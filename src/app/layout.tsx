@@ -7,6 +7,11 @@ export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://desk.kinfinds.com"),
   title: `${siteData.brandName} — Top Curated Picks`,
   description: siteData.tagline,
+  verification: {
+    other: {
+      "p:domain_verify": "727ca21e8b89fd9aa66e2e09ceb562a0",
+    },
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
