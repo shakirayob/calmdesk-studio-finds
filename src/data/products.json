@@ -5,7 +5,19 @@
   "partnerTag": "catkudos-20",
   "pinterestUrl": "https://www.pinterest.com/calmdeskfinds/",
   "pinterestHandle": "@calmdeskfinds",
-  "ebook": null,
+  "ebook": {
+    "title": "The 15-Minute CalmDesk Reset",
+    "subtitle": "A practical path to a calmer, more focused workspace—from neck-friendly monitor setup and hidden cables to modular drawers and daily reset routines. Instant PDF + EPUB.",
+    "priceLabel": "$4.99",
+    "gumroadUrl": "https://shop.kinfinds.com/l/orbjpe",
+    "chapters": [
+      "Set Up a Neck-Friendly Monitor",
+      "Hide Cables Under the Desk",
+      "Zone Drawers with Modular Trays",
+      "Build a Comfortable Focus Zone",
+      "Practice the Five-Minute Reset"
+    ]
+  },
   "products": [
     {
       "asin": "B0DJKSMV2T",
